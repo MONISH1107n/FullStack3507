@@ -3,188 +3,45 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Browse experiments from the Full-Stack Development Lab.">
-    <title>Full-Stack Development Lab | Experiments</title>
-    <style>
-      :root {
-        color-scheme: light;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        color: #172033;
-        background: #f3f6fb;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        min-height: 100vh;
-        margin: 0;
-        padding: 48px 20px;
-      }
-
-      main {
-        width: min(940px, 100%);
-        margin: 0 auto;
-      }
-
-      .hero {
-        padding: clamp(28px, 6vw, 56px);
-        border-radius: 22px;
-        color: #fff;
-        background: linear-gradient(125deg, #173b74, #2864a8);
-        box-shadow: 0 18px 44px rgb(23 32 51 / 14%);
-      }
-
-      .eyebrow {
-        margin: 0 0 10px;
-        color: #c6dcff;
-        font-size: 0.8rem;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(2rem, 7vw, 3.4rem);
-        line-height: 1.1;
-      }
-
-      .intro {
-        max-width: 620px;
-        margin: 16px 0 0;
-        color: #e4efff;
-        line-height: 1.65;
-      }
-
-      .experiments {
-        margin-top: 38px;
-      }
-
-      .section-heading {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: baseline;
-        justify-content: space-between;
-        gap: 8px 18px;
-        margin-bottom: 16px;
-      }
-
-      h2 {
-        margin: 0;
-        color: #173b74;
-        font-size: 1.35rem;
-      }
-
-      .count {
-        margin: 0;
-        color: #5b6678;
-        font-size: 0.95rem;
-      }
-
-      .card {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 24px;
-        padding: 24px;
-        border: 1px solid #e1e7f0;
-        border-radius: 16px;
-        background: #fff;
-        box-shadow: 0 12px 32px rgb(23 32 51 / 6%);
-      }
-
-      .number {
-        display: inline-block;
-        margin-bottom: 10px;
-        color: #2864a8;
-        font-size: 0.78rem;
-        font-weight: 700;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-      }
-
-      h3 {
-        margin: 0;
-        color: #172033;
-        font-size: 1.2rem;
-      }
-
-      .description {
-        margin: 8px 0 0;
-        color: #5b6678;
-        line-height: 1.55;
-      }
-
-      .open-link {
-        flex: 0 0 auto;
-        padding: 11px 16px;
-        border-radius: 9px;
-        color: #fff;
-        background: #24599a;
-        font-weight: 700;
-        text-decoration: none;
-      }
-
-      .open-link:hover {
-        background: #173b74;
-      }
-
-      .open-link:focus-visible {
-        outline: 3px solid #80b7ff;
-        outline-offset: 3px;
-      }
-
-      footer {
-        margin-top: 34px;
-        color: #667085;
-        font-size: 0.9rem;
-        text-align: center;
-      }
-
-      @media (max-width: 560px) {
-        body {
-          padding: 24px 16px;
-        }
-
-        .card {
-          align-items: flex-start;
-          flex-direction: column;
-        }
-
-        .open-link {
-          width: 100%;
-          text-align: center;
-        }
-      }
-    </style>
+    <meta name="description" content="Student profile and experiments from the Full-Stack Development Lab.">
+    <title>Full-Stack Development Lab</title>
   </head>
   <body>
+    <header>
+      <h1>Full-Stack Development Lab</h1>
+      <p>Student profile and experiment index</p>
+    </header>
+
     <main>
-      <header class="hero">
-        <p class="eyebrow">Full-Stack Development Lab</p>
-        <h1>Experiments</h1>
-        <p class="intro">A collection of practical exercises and lab work in full-stack development.</p>
-      </header>
-
-      <section class="experiments" aria-labelledby="experiments-heading">
-        <div class="section-heading">
-          <h2 id="experiments-heading">Explore the experiments</h2>
-          <p class="count">1 experiment available</p>
-        </div>
-
-        <article class="card">
-          <div>
-            <span class="number">Experiment 01</span>
-            <h3>Development Tools Setup</h3>
-            <p class="description">Set up essential full-stack development tools and learn what each one does.</p>
-          </div>
-          <a class="open-link" href="experiments/experiment-1/">Open experiment <span aria-hidden="true">→</span></a>
-        </article>
+      <section aria-labelledby="profile-heading">
+        <h2 id="profile-heading">Student Profile</h2>
+        <dl>
+          <dt>Name</dt>
+          <dd>Monish N</dd>
+          <dt>Registration Number</dt>
+          <dd>2025503507</dd>
+          <dt>Campus</dt>
+          <dd>MIT Campus, Anna University</dd>
+          <dt>Year of Study</dt>
+          <dd>2nd year</dd>
+        </dl>
       </section>
 
-      <footer>Full-Stack Development Lab</footer>
+      <section aria-labelledby="experiments-heading">
+        <h2 id="experiments-heading">Experiments</h2>
+        <p>1 experiment available</p>
+        <ol>
+          <li>
+            <h3>Experiment 1: Development Tools Setup</h3>
+            <p>Set up essential full-stack development tools and learn what each one does.</p>
+            <a href="experiments/experiment-1/">View experiment</a>
+          </li>
+        </ol>
+      </section>
     </main>
+
+    <footer>
+      <p>Full-Stack Development Lab</p>
+    </footer>
   </body>
 </html>
