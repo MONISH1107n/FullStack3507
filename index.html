@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Experiment 1 full-stack development lab report">
+    <title>Experiment 1 | Full-Stack Development Lab</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #172033;
+        background: #f3f6fb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 40px 18px;
+      }
+
+      main {
+        width: min(760px, 100%);
+        margin: 0 auto;
+        overflow: hidden;
+        border: 1px solid #e1e7f0;
+        border-radius: 18px;
+        background: #fff;
+        box-shadow: 0 16px 42px rgb(23 32 51 / 8%);
+      }
+
+      header {
+        padding: 34px clamp(22px, 6vw, 48px);
+        color: #fff;
+        background: linear-gradient(125deg, #173b74, #2864a8);
+      }
+
+      .eyebrow {
+        margin: 0 0 9px;
+        color: #c6dcff;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.8rem, 6vw, 2.6rem);
+        line-height: 1.15;
+      }
+
+      .date {
+        margin: 14px 0 0;
+        color: #e4efff;
+      }
+
+      section {
+        padding: 24px clamp(22px, 6vw, 48px);
+        border-bottom: 1px solid #e9edf4;
+      }
+
+      section:last-child {
+        border-bottom: 0;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        color: #173b74;
+        font-size: 1.1rem;
+      }
+
+      p {
+        margin: 0;
+        line-height: 1.65;
+      }
+
+      ul {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding-left: 21px;
+        line-height: 1.55;
+      }
+
+      li::marker {
+        color: #2864a8;
+      }
+
+      .stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-top: 16px;
+      }
+
+      .tag {
+        padding: 6px 11px;
+        border: 1px solid #d8e5f7;
+        border-radius: 999px;
+        color: #214e86;
+        background: #f2f7ff;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+
+      @media print {
+        body {
+          padding: 0;
+          background: #fff;
+        }
+
+        main {
+          width: 100%;
+          border: 0;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Full-Stack Development Lab</p>
+        <h1>Experiment 1: Development Tools Setup</h1>
+        <p class="date">Lab date: 24 December 2026</p>
+      </header>
+
+      <section>
+        <h2>Aim</h2>
+        <p>Install the required software and frameworks for full-stack development and understand their uses.</p>
+      </section>
+
+      <section>
+        <h2>Tools and technologies</h2>
+        <div class="stack" aria-label="Technologies covered">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">Angular</span>
+          <span class="tag">React.js</span>
+          <span class="tag">MongoDB</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Work performed</h2>
+        <ul>
+          <li>Installed the required full-stack development software and frameworks.</li>
+          <li>Reviewed the purpose of each technology and how it fits into application development.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Uses learned</h2>
+        <ul>
+          <li><strong>Node.js:</strong> Runs JavaScript outside the browser and supports server-side development.</li>
+          <li><strong>Express:</strong> Helps build web servers and APIs with Node.js.</li>
+          <li><strong>Angular:</strong> A framework for building web application user interfaces.</li>
+          <li><strong>React.js:</strong> A library for building component-based user interfaces.</li>
+          <li><strong>MongoDB:</strong> Stores application data in a document-oriented database.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Result</h2>
+        <p>The required development tools were installed, and their roles in a full-stack application were reviewed.</p>
+      </section>
+    </main>
+  </body>
+</html>
