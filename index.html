@@ -5,11 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Student profile and experiments from the Full-Stack Development Lab.">
     <title>Full-Stack Development Lab</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #17233b;
+        background: #f3f6fb;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; line-height: 1.6; }
+      .hero {
+        padding: 3.5rem 1.25rem;
+        color: #fff;
+        background: linear-gradient(130deg, #173b70, #176b78);
+      }
+      .hero-content, main, footer { width: min(100% - 2rem, 940px); margin-inline: auto; }
+      .hero p { margin: .4rem 0 0; color: #d6e8f4; }
+      h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.15; }
+      main { display: grid; gap: 1.25rem; padding-block: 2rem; }
+      section, .experiment-card {
+        padding: 1.5rem;
+        border: 1px solid #dce5ef;
+        border-radius: 1rem;
+        background: #fff;
+        box-shadow: 0 8px 24px rgb(23 35 59 / 5%);
+      }
+      h2 { margin: 0 0 1rem; color: #173b70; }
+      dl { display: grid; grid-template-columns: minmax(9rem, .7fr) 1.3fr; gap: .55rem 1rem; margin: 0; }
+      dt { color: #53647b; font-weight: 650; }
+      dd { margin: 0; }
+      .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1rem; }
+      .section-heading p { margin: 0; color: #53647b; }
+      ol { padding: 0; margin: 0; list-style: none; }
+      .experiment-card h3 { margin: 0; }
+      .experiment-card p { color: #53647b; }
+      a.button {
+        display: inline-block;
+        padding: .65rem 1rem;
+        border-radius: .6rem;
+        color: #fff;
+        background: #176b78;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      a.button:hover, a.button:focus-visible { background: #124e5a; }
+      a:focus-visible { outline: 3px solid #e6a23c; outline-offset: 3px; }
+      footer { padding: 0 0 1.5rem; color: #53647b; font-size: .9rem; }
+      @media (max-width: 520px) {
+        dl { grid-template-columns: 1fr; gap: .1rem; }
+        dd { margin-bottom: .65rem; }
+        section, .experiment-card { padding: 1.15rem; }
+      }
+    </style>
   </head>
   <body>
-    <header>
-      <h1>Full-Stack Development Lab</h1>
-      <p>Student profile and experiment index</p>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Full-Stack Development Lab</h1>
+        <p>Student profile and experiment index</p>
+      </div>
     </header>
 
     <main>
@@ -28,20 +83,22 @@
       </section>
 
       <section aria-labelledby="experiments-heading">
-        <h2 id="experiments-heading">Experiments</h2>
-        <p>1 experiment available</p>
+        <div class="section-heading">
+          <h2 id="experiments-heading">Experiments</h2>
+          <p>1 experiment available</p>
+        </div>
         <ol>
-          <li>
+          <li class="experiment-card">
             <h3>Experiment 1: Development Tools Setup</h3>
             <p>Set up essential full-stack development tools and learn what each one does.</p>
-            <a href="experiments/experiment-1/">View experiment</a>
+            <a class="button" href="experiments/experiment-1/">View experiment</a>
           </li>
         </ol>
       </section>
     </main>
 
     <footer>
-      <p>Full-Stack Development Lab</p>
+      <p>Full-Stack Development Lab · Student experiment portfolio</p>
     </footer>
   </body>
 </html>
